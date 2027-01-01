@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Space Robot</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.png">
+<meta name="theme-color" content="#000000">
 <meta name="claude:search" content="Space Robot is a 3D space shooter arcade game. The player drags a jetpack robot, which fires automatically at enemy drones that fly in shaped formations, collects spinning gold coins and rare white shield orbs, plays 5 stages per level with drone formations, a rock storm and a laser boss, clears 20 unlockable levels, buys 10 different robots with coins, and chases a high score.">
 <style>
 html,body{margin:0;height:100%;overflow:hidden;background:#0b0e24;color:#eef;font-family:system-ui,sans-serif}
@@ -508,5 +511,6 @@ function start(d){init3d();
 window.claude?.hot?.snapshot(()=>running?{v:4,L,wave,form,stones,storm,killed,bossDone,leaving,bot,rocks,shots,items,bits,score,lives,shield,t,spawn,cool,hurt,boss,foe,note,coin,gift,coins}:{});
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
 </body>
 </html>
